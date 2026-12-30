@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Portfolio We Com Group</title>
+<meta name="description" content="Affiches, films, logos et réseaux sociaux : toutes les créations de We Com Group, graphiste et motion designer à Abidjan.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Portfolio We Com Group">
+<meta property="og:description" content="Affiches, films, logos et réseaux sociaux : toutes les créations de We Com Group, graphiste et motion designer à Abidjan.">
+<meta property="og:url" content="https://jeanabrice.github.io/wecom-portfolio/">
+<meta property="og:image" content="https://jeanabrice.github.io/wecom-portfolio/partage.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="logo.webp">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <a class="logo" href="#accueil" aria-label="We Com Group, accueil"><img src="logo.webp" alt="" width="46" height="46"><b>We Com Group</b></a>
+  <div class="find">
+    <label class="sr" for="client">Client</label><select id="client"><option value="">Tous les clients</option></select>
+    <label class="sr" for="q">Rechercher</label><input id="q" type="search" placeholder="Rechercher" autocomplete="off">
+  </div>
+  <a class="btn wa" href="https://wa.me/2250747668373">WhatsApp</a>
+</header>
+
+<main>
+<section id="accueil" class="hero">
+  <div class="intro">
+    <h1>Graphiste et motion designer à Abidjan</h1>
+    <p>Affiches, films, logos, réseaux sociaux : toutes les créations sont ici, rangées par catégorie.</p>
+    <p class="count" id="count"></p>
+  </div>
+  <div class="stage">
+    <button id="board" class="board" aria-label="Ouvrir cette création">
+      <img id="still" alt=""><video id="reel" muted playsinline preload="auto"></video>
+      <i></i><i></i><i></i><i></i>
+      <span id="tag" class="tag"></span>
+    </button>
+  </div>
+  <div class="editor">
+    <div class="ctrl">
+      <button id="prev" aria-label="Film précédent"><svg viewBox="0 0 24 24"><path d="M6 5h2v14H6zM19 5v14L9 12z"/></svg></button>
+      <button id="play" aria-label="Pause"><svg viewBox="0 0 24 24"><path id="playIcon" d="M7 5h4v14H7zM13 5h4v14h-4z"/></svg></button>
+      <button id="next" aria-label="Film suivant"><svg viewBox="0 0 24 24"><path d="M16 5h2v14h-2zM5 5v14l10-7z"/></svg></button>
+      <span id="now"></span><output id="time"></output>
+    </div>
+    <div class="line">
+      <div id="track" class="track" tabindex="0" role="region" aria-label="Table de montage, faites défiler pour parcourir les films">
+        <div class="lanes"><div id="films" class="lane"></div><div id="posters" class="lane"></div></div>
+      </div>
+      <div class="head" aria-hidden="true"></div>
+    </div>
+  </div>
+</section>
+
+<div class="tools" id="tools">
+  <div class="chips scroll" id="chips" role="group" aria-label="Catégories"></div>
+</div>
+
+<div id="view" aria-live="off"><p class="wait">Chargement des créations…</p></div>
+
+<section id="clients" class="clients">
+  <h2>Clients</h2>
+  <div id="clist"></div>
+</section>
+
+<section class="contact" id="contact">
+  <h2>Parlons de votre projet</h2>
+  <a class="big" href="https://wa.me/2250747668373">Écrire sur WhatsApp</a>
+  <p>07 47 66 83 73<br>01 70 36 64 11</p>
+  <p>jeanfabriceamani@gmail.com<br>Facebook et Instagram : We Com</p>
+</section>
+</main>
+<footer>© 2026 We Com Group, Cocody Faya, Abidjan</footer>
+
+<dialog id="dlg" aria-label="Création en grand">
+  <div class="show">
+    <div id="media" class="media" tabindex="-1"></div>
+    <button id="vprev" class="nav l" aria-label="Précédent"><svg viewBox="0 0 24 24"><path d="M15 4l-8 8 8 8" fill="none"/></svg></button>
+    <button id="vnext" class="nav r" aria-label="Suivant"><svg viewBox="0 0 24 24"><path d="M9 4l8 8-8 8" fill="none"/></svg></button>
+  </div>
+  <aside>
+    <button id="close" aria-label="Fermer"><svg viewBox="0 0 24 24"><path d="M5 5l14 14M19 5L5 19" fill="none"/></svg></button>
+    <h2 id="vt"></h2>
+    <dl id="vd"></dl>
+    <div id="strip" class="strip"></div>
+    <div class="acts"><a id="ask" class="btn" href="#">Demander un visuel comme celui-ci</a><button id="copy">Copier le lien</button></div>
+  </aside>
+</dialog>
+<script src="app.js"></script>
+</body>
+</html>
