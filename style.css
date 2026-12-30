@@ -143,3 +143,6 @@ dt{font-size:13px;color:var(--soft)}dd{margin:0;font-weight:600}
  .nav{width:46px;height:46px}.nav.l{left:6px}.nav.r{right:6px}
 }
 @media(prefers-reduced-motion:reduce){*{transition:none!important}html{scroll-behavior:auto}}
+
+.services{padding:clamp(40px,6vw,88px) var(--g)}.services>p{max-width:62ch;margin-top:16px;font-size:17px;color:#3a3835}
+.svc{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:34px 44px;margin-top:40px}.svc article{border-top:4px solid var(--o);padding-top:16px}.svc h3{font-weight:800;font-size:21px;letter-spacing:-.015em}.svc p{margin-top:8px;color:#3a3835}
